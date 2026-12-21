@@ -6,22 +6,34 @@
 Fast, 120Hz-optimized reader with an app-wide Celestial Carbon & Violet-Cyan-Sakura aesthetic, spring-animated navigation icons, floating pill Reader HUD, episode thumbnail previews, automatic Keiyoushi extension updates, and end-to-end AES-256-GCM automatic Supabase account syncing.
 
 [![Latest Release](https://img.shields.io/github/v/release/Boladale-01/Tsukiyomi?label=Latest%20Release&color=9D7BFF&style=for-the-badge)](https://github.com/Boladale-01/Tsukiyomi/releases/latest)
-[![Download APK](https://img.shields.io/badge/Download%20APK-v0.26.0%20(arm64)-38BDF8?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Boladale-01/Tsukiyomi/releases/download/v0.26.0/Tsukiyomi-arm64-v8a-v0.26.0.apk)
+[![Download APK](https://img.shields.io/badge/Download%20APK-v0.27.0%20(arm64)-38BDF8?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Boladale-01/Tsukiyomi/releases/download/v0.27.0/Tsukiyomi-arm64-v8a-v0.27.0.apk)
 
 </div>
 
 ---
 
-## Direct APK Download (`v0.26.0`)
+## Direct APK Download (`v0.27.0`)
 
 - **Latest Release (arm64-v8a — S23 Ultra & Modern Android Phones):**  
-  [**Download Tsukiyomi-arm64-v8a-v0.26.0.apk**](https://github.com/Boladale-01/Tsukiyomi/releases/download/v0.26.0/Tsukiyomi-arm64-v8a-v0.26.0.apk)
+  [**Download Tsukiyomi-arm64-v8a-v0.27.0.apk**](https://github.com/Boladale-01/Tsukiyomi/releases/download/v0.27.0/Tsukiyomi-arm64-v8a-v0.27.0.apk)
 - **All Releases:**  
   [https://github.com/Boladale-01/Tsukiyomi/releases](https://github.com/Boladale-01/Tsukiyomi/releases)
 
 ---
 
-## Highlights in `v0.26.0`
+## Highlights in `v0.27.0`
+
+- **Dark Editorial UI Redesign:**
+  - Refined typography, spacing, pill controls, and hairline dividers across **Home**, **Library**, **Updates**, **Browse**, **Series Details**, **More**, **Account**, and the **Bottom Navigation Bar** in Tsukiyomi's dark palette.
+  - Preserves the existing **Reader** layout while matching its floating chrome to the updated dark components, and keeps real **episode chapter thumbnails** in Series Details.
+- **Library `All` & `Lists` Controls:**
+  - Added dedicated **`All`** and **`Lists`** pill buttons in the Library so you can view every saved series together (deduplicated) or open a clean sheet of all custom lists with item counts and an **Edit lists** shortcut.
+- **Zero-Lag Off-Main-Thread Profile Sync:**
+  - Replaced the foreground-service restart loop with a single-lane off-main-thread sync pipeline, lock-free outbound delta channel, dedicated REST & Realtime WebSocket clients, and foreground/background lifecycle syncing so cloud sync runs smoothly without UI lag.
+
+---
+
+## Previous Highlights (`v0.26.0`)
 
 - **R8-Minified Production-Speed Release (`devRelease`):**
   - Ships non-debuggable R8-shrunk APKs signed for in-place updates so compose UI, image decoding, and navigation run without debug-build overhead.
