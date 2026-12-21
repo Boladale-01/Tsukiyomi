@@ -6,22 +6,33 @@
 Fast, 120Hz-optimized reader with an app-wide Celestial Carbon & Violet-Cyan-Sakura aesthetic, spring-animated navigation icons, floating pill Reader HUD, episode thumbnail previews, automatic Keiyoushi extension updates, and end-to-end AES-256-GCM automatic Supabase account syncing.
 
 [![Latest Release](https://img.shields.io/github/v/release/Boladale-01/Tsukiyomi?label=Latest%20Release&color=9D7BFF&style=for-the-badge)](https://github.com/Boladale-01/Tsukiyomi/releases/latest)
-[![Download APK](https://img.shields.io/badge/Download%20APK-v0.27.0%20(arm64)-38BDF8?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Boladale-01/Tsukiyomi/releases/download/v0.27.0/Tsukiyomi-arm64-v8a-v0.27.0.apk)
+[![Download APK](https://img.shields.io/badge/Download%20APK-v0.27.1%20(arm64)-38BDF8?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Boladale-01/Tsukiyomi/releases/download/v0.27.1/Tsukiyomi-arm64-v8a-v0.27.1.apk)
 
 </div>
 
 ---
 
-## Direct APK Download (`v0.27.0`)
+## Direct APK Download (`v0.27.1`)
 
 - **Latest Release (arm64-v8a — S23 Ultra & Modern Android Phones):**  
-  [**Download Tsukiyomi-arm64-v8a-v0.27.0.apk**](https://github.com/Boladale-01/Tsukiyomi/releases/download/v0.27.0/Tsukiyomi-arm64-v8a-v0.27.0.apk)
+  [**Download Tsukiyomi-arm64-v8a-v0.27.1.apk**](https://github.com/Boladale-01/Tsukiyomi/releases/download/v0.27.1/Tsukiyomi-arm64-v8a-v0.27.1.apk)
 - **All Releases:**  
   [https://github.com/Boladale-01/Tsukiyomi/releases](https://github.com/Boladale-01/Tsukiyomi/releases)
 
 ---
 
-## Highlights in `v0.27.0`
+## Highlights in `v0.27.1`
+
+- **Simplified Account & Physical Auto-Sync Switch:**
+  - Removed technical sync jargon and setup dialogs from the account card — logged-out users see a clean **Log in** and **Sign up** prompt, and logged-in users get a dedicated physical **Auto-sync** toggle switch plus seamless two-way **Sync now**.
+- **Continue Reading Fix:**
+  - Anchors Continue Reading directly on your last-read chapter so finishing a chapter advances to the exact next unread chapter (while still hiding caught-up series), tracks live `readAt`/`lastRead` updates across devices, and adds an in-progress library fallback after sync.
+- **Tablet / Post-Login Chapter Order & Missing Chapters Fix:**
+  - Added chapter-number tie-breakers for tied `sourceOrder`/upload dates, normalized chapter order and sort flags during cloud restore, and eliminated false "missing chapters" banners when chapters are out of order.
+
+---
+
+## Previous Highlights (`v0.27.0`)
 
 - **Dark Editorial UI Redesign:**
   - Refined typography, spacing, pill controls, and hairline dividers across **Home**, **Library**, **Updates**, **Browse**, **Series Details**, **More**, **Account**, and the **Bottom Navigation Bar** in Tsukiyomi's dark palette.
