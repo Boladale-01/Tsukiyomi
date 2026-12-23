@@ -6,22 +6,35 @@
 Fast, 120Hz-optimized reader with an app-wide Celestial Carbon & Violet-Cyan-Sakura aesthetic, spring-animated navigation icons, floating pill Reader HUD, episode thumbnail previews, automatic Keiyoushi extension updates, and end-to-end AES-256-GCM automatic Supabase account syncing.
 
 [![Latest Release](https://img.shields.io/github/v/release/Boladale-01/Tsukiyomi?label=Latest%20Release&color=9D7BFF&style=for-the-badge)](https://github.com/Boladale-01/Tsukiyomi/releases/latest)
-[![Download APK](https://img.shields.io/badge/Download%20APK-v0.27.1%20(arm64)-38BDF8?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Boladale-01/Tsukiyomi/releases/download/v0.27.1/Tsukiyomi-arm64-v8a-v0.27.1.apk)
+[![Download APK](https://img.shields.io/badge/Download%20APK-v0.28.0%20(arm64)-38BDF8?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Boladale-01/Tsukiyomi/releases/download/v0.28.0/Tsukiyomi-arm64-v8a-v0.28.0.apk)
 
 </div>
 
 ---
 
-## Direct APK Download (`v0.27.1`)
+## Direct APK Download (`v0.28.0`)
 
 - **Latest Release (arm64-v8a — S23 Ultra & Modern Android Phones):**  
-  [**Download Tsukiyomi-arm64-v8a-v0.27.1.apk**](https://github.com/Boladale-01/Tsukiyomi/releases/download/v0.27.1/Tsukiyomi-arm64-v8a-v0.27.1.apk)
+  [**Download Tsukiyomi-arm64-v8a-v0.28.0.apk**](https://github.com/Boladale-01/Tsukiyomi/releases/download/v0.28.0/Tsukiyomi-arm64-v8a-v0.28.0.apk)
+- **Universal APK (All Architectures):**  
+  [**Download Tsukiyomi-universal-v0.28.0.apk**](https://github.com/Boladale-01/Tsukiyomi/releases/download/v0.28.0/Tsukiyomi-universal-v0.28.0.apk)
 - **All Releases:**  
   [https://github.com/Boladale-01/Tsukiyomi/releases](https://github.com/Boladale-01/Tsukiyomi/releases)
 
 ---
 
-## Highlights in `v0.27.1`
+## Highlights in `v0.28.0`
+
+- **Allo Interface Typography & Tabular Numerals:**
+  - Bundled Josh Puckett's **Allo** typeface (4 static OTF weights) paired with editorial serif headings across every screen, with OpenType tabular figures (`tnum, ss03, ss05`) on chapter counts, progress badges, and `EP #` labels.
+- **Tactile GPU-Only Press Motion:**
+  - Added `TsukiyomiMotion` (`cubic-bezier(0.23, 1, 0.32, 1)`, asymmetric enter/exit timings, and `graphicsLayer` press-scale feedback with subtle haptics) across pills, cards, bottom navigation, and reader chrome.
+- **9-Pass UI Craft Polish & Design System Tokens:**
+  - Refined every primary screen onto a strict `4dp` grid with `>= 44dp` tap targets, `>= 16sp` search & auth inputs, mathematically matched nested corner radii (`inner = outer - padding`), `8%` hairline dividers, and clean sentence-case copy while preserving dark mode, the Reader layout, chapter episode thumbnails, Library `All`/`Lists`, Continue Reading, and simplified Account & Auto-sync controls.
+
+---
+
+## Previous Highlights (`v0.27.1`)
 
 - **Simplified Account & Physical Auto-Sync Switch:**
   - Removed technical sync jargon and setup dialogs from the account card — logged-out users see a clean **Log in** and **Sign up** prompt, and logged-in users get a dedicated physical **Auto-sync** toggle switch plus seamless two-way **Sync now**.
