@@ -1,102 +1,76 @@
 ---
-version: alpha
-name: Tsukiyomi (Figma Color-Block Editorial System)
-website: "https://github.com/Boladale/Tsukiyomi"
-description: "A confident editorial frame interrupted by oversized, hand-cut pastel color blocks (#c5b0f4 lilac, #dceeb1 lime, #f4ecd6 cream, #c8e6cd mint, #f3c9b6 coral, #1f1d3d deep navy). Zero gradients, zero glass, and crisp architectural rectangular corners (2px, 6px, 8px, 12px) with pure black/white ink contrast and monospace taxonomy eyebrows."
+version: 2.0
+name: Tsukiyomi (Nocturnal Editorial Design System)
+website: "https://github.com/Boladale-01/Tsukiyomi"
+description: "A calm, nocturnal dark-mode reading interface built on deep obsidian ink neutrals (#090B10 to #1C2333), warm serif page titles paired with Josh Puckett's Allo sans-serif interface typeface, one restrained twilight-violet accent (#9D7BFF), strict 4dp spacing, mathematically matched nested corners, and GPU-only ease-out press feedback."
 
 colors:
-  primary: "#000000"
-  on-primary: "#ffffff"
-  ink: "#000000"
-  canvas: "#ffffff"
-  inverse-canvas: "#0d0c18"
-  inverse-ink: "#ffffff"
-  on-inverse-soft: "#ffffff"
-  hairline: "#e6e6e6"
-  hairline-dark: "#2e2b52"
-  hairline-soft: "#f1f1f1"
-  surface-soft: "#f7f7f5"
-  block-lime: "#dceeb1"
-  block-lilac: "#c5b0f4"
-  block-cream: "#f4ecd6"
-  block-pink: "#efd4d4"
-  block-mint: "#c8e6cd"
-  block-coral: "#f3c9b6"
-  block-navy: "#1f1d3d"
-  accent-magenta: "#ff3d8b"
-  semantic-success: "#1ea64a"
-  overlay-scrim: "#000000"
+  background: "#090B10"
+  surface-low: "#0F131C"
+  surface: "#141926"
+  surface-high: "#1C2333"
+  surface-highest: "#252E42"
+  primary-container: "#261C4A"
+  primary: "#9D7BFF"
+  on-primary: "#090B10"
+  text-primary: "#F8FAFC"
+  text-secondary: "#94A3B8"
+  hairline: "#1E2638"
+  semantic-error: "#F87171"
 
 typography:
-  display-xl:
-    fontFamily: SansSerif
+  display:
+    fontFamily: Serif
+    fontWeight: 600
     fontSize: 32px
-    fontWeight: 700
-    lineHeight: 1.05
-    letterSpacing: -0.96px
-  headline:
-    fontFamily: SansSerif
+    lineHeight: 38px
+  heading:
+    fontFamily: Serif
+    fontWeight: 600
     fontSize: 22px
-    fontWeight: 700
-    lineHeight: 1.25
-    letterSpacing: -0.26px
-  subhead:
-    fontFamily: SansSerif
-    fontSize: 16px
-    fontWeight: 400
-    lineHeight: 1.35
-    letterSpacing: -0.14px
-  card-title:
-    fontFamily: SansSerif
-    fontSize: 15px
-    fontWeight: 700
-    lineHeight: 1.35
-    letterSpacing: 0px
+    lineHeight: 28px
   body:
-    fontFamily: SansSerif
-    fontSize: 14px
+    fontFamily: Allo
     fontWeight: 400
-    lineHeight: 1.45
-    letterSpacing: -0.14px
-  button:
-    fontFamily: SansSerif
-    fontSize: 14px
-    fontWeight: 600
-    lineHeight: 1.30
-    letterSpacing: -0.10px
-  eyebrow:
-    fontFamily: Monospace
-    fontSize: 11px
-    fontWeight: 600
-    lineHeight: 1.20
-    letterSpacing: 0.54px
-  caption:
-    fontFamily: Monospace
-    fontSize: 10px
+    fontSize: 16px
+    lineHeight: 24px
+  label:
+    fontFamily: Allo
     fontWeight: 500
-    lineHeight: 1.00
-    letterSpacing: 0.60px
-
-rounded:
-  xs: 2px
-  sm: 6px
-  md: 8px
-  lg: 12px
+    fontSize: 14px
+    lineHeight: 20px
+    fontFeature: "tnum, ss03, ss05"
+  caption:
+    fontFamily: Allo
+    fontWeight: 400
+    fontSize: 12px
+    lineHeight: 16px
+    fontFeature: "tnum, ss03, ss05"
 
 spacing:
-  hair: 1px
-  xxs: 4px
-  xs: 8px
-  sm: 12px
-  md: 16px
-  lg: 20px
-  xl: 24px
-  xxl: 32px
+  grid: 4px
+  page-horizontal: 20px
+  tap-target-min: 44px
+  section-gap: 16px
+
+rounded:
+  cover: 8px
+  control: 12px
+  card: 16px
+  panel: 20px
+  pill: 999px
+
+motion:
+  easing: "cubic-bezier(0.23, 1, 0.32, 1)"
+  press-scale: 0.97
+  press-ms: 140
+  feedback-ms: 180
+  enter-ms: 220
+  exit-ms: 160
 ---
 
-## Overview
+## Principles
 
-Tsukiyomi adopts the **Figma Color-Block Editorial System**:
-- **No gradients, no glass, no pills**: Every surface is flat and opaque with crisp 1px–1.5px solid borders and structured rectangular corners (`2px`, `6px`, `8px`, `12px`).
-- **Oversized Pastel Color-Block Sections**: Full-width story panels in **Lilac (`#C5B0F4`)**, **Lime (`#DCEEB1`)**, **Cream (`#F4ECD6`)**, **Mint (`#C8E6CD`)**, **Coral (`#F3C9B6`)**, and **Deep Navy (`#1F1D3D`)** organize the Home feed into distinct editorial chapters.
-- **Monospace Eyebrows & Tight Headlines**: Uppercase monospace category markers (`01 // CONTINUE READING`, `02 // EXTERNAL DISCOVERY`) paired with bold, negative-tracked headlines.
+- **Quiet chrome, vibrant stories**: Surfaces stay neutral dark obsidian with subtle `1dp` hairlines so manga and webtoon artwork carries the screen's color.
+- **Allo + Serif pairing**: Warm Allo sans-serif for every UI control, input, and metadata figure (`tnum` tabular numerals); editorial serif strictly for page and section headings.
+- **Strict craft rules**: 4dp grid, `>= 44dp` tap targets, `>= 16sp` text inputs, matched nested corner radii (`inner = outer - padding`), sentence-case labels without uppercase tracking or exclamation marks, and GPU-only transform/opacity transitions.
